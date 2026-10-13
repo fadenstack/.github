@@ -1,9 +1,7 @@
 <!--
   Organisation profile README (github.com/fadenstack/.github, profile/README.md).
-  Repo links follow llm-port-dev/rename/README.md. Until fadenstack/fadenstack and
-  the other repos are published here, links point to the llm-port repos (to be archived, not
-  transferred). Switch them then, restore the Guide/Website links, and drop the 0.4.0 note in
-  Quick start once it is released. Banner source: brand/github-profile/banner.html.
+  Add the live demo link once it exists. Banners: fadenstack.com repository, brand/banner.html
+  (`node brand/render.mjs --copy`).
 -->
 
 <p align="center">
@@ -23,12 +21,12 @@
 
 <p align="center">
   <a href="#quick-start"><b>Quick start</b></a> ·
-  <a href="https://github.com/llm-port/llm-port-core">Core repo</a> ·
+  <a href="https://fadenstack.com">Website</a> ·
+  <a href="https://help.fadenstack.com">Help</a> ·
+  <a href="https://developers.fadenstack.com">Developers</a> ·
+  <a href="https://github.com/fadenstack/fadenstack">Core repo</a> ·
   <a href="https://emagin8.de/contact?subject=Fadenstack">Contact</a>
-  <!-- Once live:
-  · <a href="https://fadenstack.com/docs/">Guide</a>
-  · <a href="https://fadenstack.com">Website</a>
-  · <a href="https://demo.fadenstack.com">Live demo</a> -->
+  <!-- Once live: · <a href="https://demo.fadenstack.com">Live demo</a> -->
 </p>
 
 <p align="center">
@@ -93,14 +91,12 @@ pipx install fadenstack
 faden deploy
 ```
 
-> Fadenstack 0.4.0, the first release under the new name, is being prepared. The previous release, llm.port 0.3.0 (`llmport-cli`), keeps working but stays on the llm.port line.
-
-Open `http://<server>` and sign in. Add your GPU machines under **Machines → Add a machine** and deploy a model from the **model marketplace**. Your people can start chatting, and your apps can use any OpenAI client:
+Open the address `faden deploy` prints, such as `https://<server>`, and sign in. It serves HTTPS with a certificate made on the server; trust its `~/fadenstack/tls/ca.crt` once ([HTTPS and trust](https://help.fadenstack.com/operate/https/)), or bring your own certificate. Add your GPU machines under **Machines → Add a machine** and deploy a model from the **model marketplace**. Your people can start chatting, and your apps can use any OpenAI client:
 
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="http://<server>/v1", api_key="<your key>")
+client = OpenAI(base_url="https://<server>/v1", api_key="<your key>")
 reply = client.chat.completions.create(
     model="qwen-chat",
     messages=[{"role": "user", "content": "Hello from Fadenstack"}],
@@ -156,16 +152,16 @@ flowchart TB
 
 | Repository | What it is |
 |---|---|
-| **[fadenstack](https://github.com/llm-port/llm-port-core)** | The platform: gateway, chat, console and control plane, PII service, MCP and skills registries, plus the CLI and the node agent. Apache-2.0. |
-| **[mcp-server-brave](https://github.com/llm-port/mcp-server-brave)** | Brave Search as MCP tools, for web and local search. Apache-2.0. |
-| **[mcp-server-searxng](https://github.com/llm-port/mcp-server-searxng)** | Web search through your own SearXNG, with SearXNG and the MCP server in one container. Apache-2.0. |
-| **[mcp-server-webscraper](https://github.com/llm-port/mcp-server-webscraper)** | Turns web pages into compact, model-ready text or Markdown. Apache-2.0. |
+| **[fadenstack](https://github.com/fadenstack/fadenstack)** | The platform: gateway, chat, console and control plane, PII service, MCP and skills registries, plus the CLI and the node agent. Apache-2.0. |
+| **[fadenstack-sdk-dotnet](https://github.com/fadenstack/fadenstack-sdk-dotnet)** · **[fadenstack-sdk-typescript](https://github.com/fadenstack/fadenstack-sdk-typescript)** | SDKs for agents in other software (`Fadenstack.Client`, `Fadenstack.Agents`; `@fadenstack/client`, `@fadenstack/agents`): tools, approvals, sessions on the device and a chat panel. Apache-2.0. |
+| **[mcp-server-brave](https://github.com/fadenstack/mcp-server-brave)** | Brave Search as MCP tools, for web and local search. Apache-2.0. |
+| **[mcp-server-searxng](https://github.com/fadenstack/mcp-server-searxng)** | Web search through your own SearXNG, with SearXNG and the MCP server in one container. Apache-2.0. |
+| **[mcp-server-webscraper](https://github.com/fadenstack/mcp-server-webscraper)** | Turns web pages into compact, model-ready text or Markdown. Apache-2.0. |
 
-Fadenstack continues the llm.port project under a new name. Until its repositories are published here, the links open their predecessors in the [llm-port](https://github.com/llm-port) organization, where the core is called `llm-port-core` and the last release, 0.3.0, is Apache-2.0.
+Fadenstack continues the llm.port project under a new name; the [llm-port](https://github.com/llm-port) organization keeps that line's archive, up to its last release, 0.3.0.
 
 <!--
   Add these rows as each repository becomes public:
-| **fadenstack-sdk-dotnet** · **fadenstack-sdk-typescript** | SDKs for agents in other software (`Faden.Client`, `@fadenstack/client`): tools, approvals, sessions on the device and a chat panel. Apache-2.0. |
 | **fadenstack-rag** | The retrieval engine: vector, keyword and hybrid search over your documents and file servers. |
 | **fadenstack-docling** | Rich document extraction (tables, images, pages) feeding the knowledge base. |
 | **fadenstack-auth** · **fadenstack-mailer** | Single sign-on and mail delivery services. |
