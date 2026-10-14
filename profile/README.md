@@ -30,7 +30,9 @@
 </p>
 
 <p align="center">
-  <img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-486A91?style=flat-square&labelColor=0A0E1A">
+  <a href="https://github.com/fadenstack/fadenstack/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/fadenstack/fadenstack?label=release&style=flat-square&color=486A91&labelColor=0A0E1A"></a>
+  <a href="https://pypi.org/project/fadenstack/"><img alt="fadenstack on PyPI" src="https://img.shields.io/pypi/v/fadenstack?label=pypi&style=flat-square&color=486A91&labelColor=0A0E1A"></a>
+  <a href="https://github.com/fadenstack/fadenstack/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/fadenstack/fadenstack?label=licence&style=flat-square&color=486A91&labelColor=0A0E1A"></a>
   <img alt="Self-hosted" src="https://img.shields.io/badge/runs%20on-your%20hardware-486A91?style=flat-square&labelColor=0A0E1A">
   <img alt="API: OpenAI-compatible" src="https://img.shields.io/badge/API-OpenAI--compatible-486A91?style=flat-square&labelColor=0A0E1A">
   <img alt="Console in English, German, Français, Spanish and Chinese" src="https://img.shields.io/badge/console-EN%20%C2%B7%20DE%20%C2%B7%20FR%20%C2%B7%20ES%20%C2%B7%20%E4%B8%AD%E6%96%87-486A91?style=flat-square&labelColor=0A0E1A">
@@ -153,7 +155,7 @@ flowchart TB
 | Repository | What it is |
 |---|---|
 | **[fadenstack](https://github.com/fadenstack/fadenstack)** | The platform: gateway, chat, console and control plane, PII service, MCP and skills registries, plus the CLI and the node agent. Apache-2.0. |
-| **[fadenstack-sdk-dotnet](https://github.com/fadenstack/fadenstack-sdk-dotnet)** · **[fadenstack-sdk-typescript](https://github.com/fadenstack/fadenstack-sdk-typescript)** | SDKs for agents in other software (`Fadenstack.Client`, `Fadenstack.Agents`; `@fadenstack/client`, `@fadenstack/agents`): tools, approvals, sessions on the device and a chat panel. Apache-2.0. |
+| **[fadenstack-sdk-dotnet](https://github.com/fadenstack/fadenstack-sdk-dotnet)** · **[fadenstack-sdk-typescript](https://github.com/fadenstack/fadenstack-sdk-typescript)** | SDKs for agents in other software (`Fadenstack.Client`, `Fadenstack.Agents`; `@fadenstack/client`, `@fadenstack/agents`): tools, approvals, sessions on the device and a chat panel. Apache-2.0.<br><a href="https://www.nuget.org/packages/Fadenstack.Agents"><img alt="Fadenstack.Agents on NuGet" src="https://img.shields.io/nuget/vpre/Fadenstack.Agents?label=nuget&style=flat-square&color=486A91&labelColor=0A0E1A"></a> <a href="https://www.npmjs.com/package/@fadenstack/agents"><img alt="@fadenstack/agents on npm" src="https://img.shields.io/npm/v/@fadenstack/agents?label=npm&style=flat-square&color=486A91&labelColor=0A0E1A"></a> |
 | **[mcp-server-brave](https://github.com/fadenstack/mcp-server-brave)** | Brave Search as MCP tools, for web and local search. Apache-2.0. |
 | **[mcp-server-searxng](https://github.com/fadenstack/mcp-server-searxng)** | Web search through your own SearXNG, with SearXNG and the MCP server in one container. Apache-2.0. |
 | **[mcp-server-webscraper](https://github.com/fadenstack/mcp-server-webscraper)** | Turns web pages into compact, model-ready text or Markdown. Apache-2.0. |
