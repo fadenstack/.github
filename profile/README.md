@@ -1,6 +1,6 @@
 <!--
   Organisation profile README (github.com/fadenstack/.github, profile/README.md).
-  Add the live demo link once it exists. Banners: fadenstack.com repository, brand/banner.html
+  Add the live demo link once it exists. Banners: fadenstack-dev repository, design/banners/banner.html
   (`node brand/render.mjs --copy`).
 -->
 
